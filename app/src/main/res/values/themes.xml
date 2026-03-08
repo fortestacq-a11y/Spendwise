@@ -1,0 +1,12 @@
+<resources>
+    <!--
+      Base application theme.
+      The activity uses Jetpack Compose so this is a minimal theme
+      referencing the stone background color.
+    -->
+    <style name="Theme.SpendWise" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/stone_base</item>
+        <item name="android:statusBarColor">@color/stone_base</item>
+        <item name="android:navigationBarColor">@color/stone_base</item>
+    </style>
+</resources>

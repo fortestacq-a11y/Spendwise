@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SpendWise Zen Stone palette -->
+    <color name="stone_base">#F8F4E1</color>
+    <color name="stone_dark">#D4BD8B</color>
+    <color name="stone_shadow">#E2D9C2</color>
+    <color name="zen_text">#706233</color>
+    <color name="accent_gold">#B0926A</color>
+    <color name="zen_deep">#4A401F</color>
+    <color name="zen_charcoal">#3D382B</color>
+    <color name="zen_red">#A67B7B</color>
+    <color name="zen_green">#7B8F7B</color>
+</resources>
